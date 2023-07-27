@@ -54,5 +54,5 @@ https://nbrp.jp/
 GBIF  
 https://www.gbif.org/ja/  
 
-JBIF
+JBIF  
 https://gbif.jp/  

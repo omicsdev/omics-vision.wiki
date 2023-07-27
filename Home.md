@@ -22,7 +22,7 @@ MassBank [[1](http://www.massbank.jp/), [2](https://www.mssj.jp/massbank/), [3](
 [MetaboLights](https://www.ebi.ac.uk/metabolights/)  
 [Metabolomics Workbench](https://www.metabolomicsworkbench.org/)  
 [GNPS](https://gnps.ucsd.edu/)  
-[mzCloud[(https://www.mzcloud.org/)
+[mzCloud](https://www.mzcloud.org/)
 
 ### Biodiversity database
 

@@ -4,17 +4,17 @@
 [researchmap](https://researchmap.jp/read0116102)  
 
 ### Genome database 
-Cats-I [[1](https://cat.annotation.jp/), [2](https://sites.google.com/view/minoriarahori/%E6%97%A5%E6%9C%AC%E7%8C%AB%E3%82%B2%E3%83%8E%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88　)]  
+Cats-I [[1](https://cat.annotation.jp/), [proj](https://sites.google.com/view/minoriarahori/%E6%97%A5%E6%9C%AC%E7%8C%AB%E3%82%B2%E3%83%8E%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88　)]  
 [MarpolBase](https://marchantia.info/)  
 [Plant GARDEN](https://plantgarden.jp/ja/index)  
 [Ensembl](https://asia.ensembl.org/)  
 
 ### Metabolome database  
 
-MassBase [[1](http://webs2.kazusa.or.jp/massbase/), [2](https://www.jstage.jst.go.jp/article/plantbiotechnology/38/1/38_20.0911a/_article/-char/ja)]  
-Metabolonote [[1](http://metabolonote.kazusa.or.jp/Main_Page), [2](https://www.frontiersin.org/articles/10.3389/fbioe.2015.00038/full)]  
-TOMATOMET [[1](http://metabolites.in/tomato-fruits/), [2](https://onlinelibrary.wiley.com/doi/full/10.1002/pld3.318  )]  
-MassBank [[1](http://www.massbank.jp/), [2](https://www.mssj.jp/massbank/), [3](https://github.com/MassBank/), [4](https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full/10.1002/jms.1777)]  
+MassBase [[1](http://webs2.kazusa.or.jp/massbase/), [ref](https://www.jstage.jst.go.jp/article/plantbiotechnology/38/1/38_20.0911a/_article/-char/ja)]  
+Metabolonote [[1](http://metabolonote.kazusa.or.jp/Main_Page), [ref](https://www.frontiersin.org/articles/10.3389/fbioe.2015.00038/full)]  
+TOMATOMET [[1](http://metabolites.in/tomato-fruits/), [ref](https://onlinelibrary.wiley.com/doi/full/10.1002/pld3.318  )]  
+MassBank [[1](http://www.massbank.jp/), [2](https://www.mssj.jp/massbank/), [3](https://github.com/MassBank/), [ref](https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full/10.1002/jms.1777)]  
 
 [KNApSAcK Family](http://www.knapsackfamily.com/KNApSAcK_Family/)  
 [KEGG](https://www.genome.jp/kegg/kegg_ja.html)  

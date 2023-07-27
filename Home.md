@@ -4,6 +4,16 @@
 researchmap  
 https://researchmap.jp/read0116102  
 
+### Genome database 
+Cats-I  
+https://cat.annotation.jp/  
+
+MarpolBase  
+https://marchantia.info/  
+
+Plant GARDEN  
+https://plantgarden.jp/ja/index  
+
 ### Metabolome database  
 
 MassBase  
@@ -35,3 +45,14 @@ https://www.metabolomicsworkbench.org/
 
 GNPS  
 https://gnps.ucsd.edu/  
+
+### Biodiversity database
+
+NBRP  
+https://nbrp.jp/  
+
+GBIF  
+https://www.gbif.org/ja/  
+
+JBIF
+https://gbif.jp/  

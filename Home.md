@@ -14,7 +14,7 @@ https://marchantia.info/
 Plant GARDEN  
 https://plantgarden.jp/ja/index  
 
-Ensembl
+Ensembl  
 https://asia.ensembl.org/  
 
 ### Metabolome database  
@@ -55,7 +55,7 @@ https://www.metabolomicsworkbench.org/
 GNPS  
 https://gnps.ucsd.edu/  
 
-mzCloud
+mzCloud  
 https://www.mzcloud.org/
 
 ### Biodiversity database

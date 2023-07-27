@@ -14,6 +14,9 @@ https://marchantia.info/
 Plant GARDEN  
 https://plantgarden.jp/ja/index  
 
+Ensembl
+https://asia.ensembl.org/  
+
 ### Metabolome database  
 
 MassBase  
@@ -34,6 +37,12 @@ https://www.mssj.jp/massbank/
 https://github.com/MassBank/  
 https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full/10.1002/jms.1777  
 
+KNApSAcK Family  
+http://www.knapsackfamily.com/KNApSAcK_Family/
+
+KEGG  
+https://www.genome.jp/kegg/kegg_ja.html
+
 MetaboBank  
 https://www.ddbj.nig.ac.jp/metabobank/  
 
@@ -46,6 +55,9 @@ https://www.metabolomicsworkbench.org/
 GNPS  
 https://gnps.ucsd.edu/  
 
+mzCloud
+https://www.mzcloud.org/
+
 ### Biodiversity database
 
 NBRP  
@@ -56,3 +68,6 @@ https://www.gbif.org/ja/
 
 JBIF  
 https://gbif.jp/  
+
+OBIS  
+https://obis.org/  

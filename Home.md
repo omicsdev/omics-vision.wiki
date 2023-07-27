@@ -2,9 +2,7 @@ Welcome to the test1 wiki!
 
 # Test h1
 ## Test h2
-### Test h3
-_Test italic_
-**Test bold**
+### Metabolome database  
 
 MassBase  
 http://webs2.kazusa.or.jp/massbase/  

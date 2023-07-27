@@ -1,15 +1,14 @@
 # OMICS VISION  
 
 ### CV  
-researchmap  
-https://researchmap.jp/read0116102  
+[researchmap](https://researchmap.jp/read0116102)  
 
 ### Genome database 
-Cats-I [[1](https://cat.annotation.jp/) [2](https://sites.google.com/view/minoriarahori/%E6%97%A5%E6%9C%AC%E7%8C%AB%E3%82%B2%E3%83%8E%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88　)]  
+Cats-I [[1](https://cat.annotation.jp/), [2](https://sites.google.com/view/minoriarahori/%E6%97%A5%E6%9C%AC%E7%8C%AB%E3%82%B2%E3%83%8E%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88　)]  
 
-MarpolBase [1](https://marchantia.info/)  
+[MarpolBase](https://marchantia.info/)  
 
-Plant GARDEN [1](https://plantgarden.jp/ja/index)  
+[Plant GARDEN](https://plantgarden.jp/ja/index)  
 
 [Ensembl](https://asia.ensembl.org/)  
 

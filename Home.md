@@ -8,6 +8,10 @@ Cats-I [[1](https://cat.annotation.jp/), [project](https://sites.google.com/view
 [MarpolBase](https://marchantia.info/)  
 [Plant GARDEN](https://plantgarden.jp/ja/index)  
 [Ensembl](https://asia.ensembl.org/)  
+DDBJ [[1](https://www.ddbj.nig.ac.jp/index.html), [github](https://github.com/ddbj/)]  
+NCBI [[1](https://www.ncbi.nlm.nih.gov/), [github](https://github.com/ncbi)]   
+EBI [[1](https://www.ebi.ac.uk/)]  
+INSDC [[1](https://www.insdc.org/)]  
 
 ### Metabolome database  
 
@@ -18,7 +22,7 @@ MassBank [[1](http://www.massbank.jp/), [2](https://www.mssj.jp/massbank/), [git
 [KNApSAcK Family](http://www.knapsackfamily.com/KNApSAcK_Family/)  
 [KEGG](https://www.genome.jp/kegg/kegg_ja.html)  
 [MetaboBank](https://www.ddbj.nig.ac.jp/metabobank/)  
-MetaboLights [[1](https://www.ebi.ac.uk/metabolights/), [github](https://github.com/EBI-Metabolights/)] 
+MetaboLights [[1](https://www.ebi.ac.uk/metabolights/), [github](https://github.com/EBI-Metabolights/)]  
 [Metabolomics Workbench](https://www.metabolomicsworkbench.org/)  
 [GNPS](https://gnps.ucsd.edu/)  
 [mzCloud](https://www.mzcloud.org/)
@@ -29,3 +33,4 @@ MetaboLights [[1](https://www.ebi.ac.uk/metabolights/), [github](https://github.
 [GBIF](https://www.gbif.org/ja/)  
 [JBIF](https://gbif.jp/)  
 [OBIS](https://obis.org/)  
+[Blue economy](https://www.theblueeconomy.org/en/)  

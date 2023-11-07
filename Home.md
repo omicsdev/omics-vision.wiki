@@ -26,7 +26,8 @@ MassBank [[1](http://www.massbank.jp/), [2](https://www.mssj.jp/massbank/), [git
 MetaboLights [[1](https://www.ebi.ac.uk/metabolights/), [github](https://github.com/EBI-Metabolights/)]  
 [Metabolomics Workbench](https://www.metabolomicsworkbench.org/)  
 [GNPS](https://gnps.ucsd.edu/)  
-[mzCloud](https://www.mzcloud.org/)
+[mzCloud](https://www.mzcloud.org/)  
+[CSI:FingerID](https://bio.informatik.uni-jena.de/software/sirius/)
 
 ### Biodiversity database
 

@@ -37,6 +37,7 @@ MetaboLights [[1](https://www.ebi.ac.uk/metabolights/), [github](https://github.
 [OBIS](https://obis.org/)  
 [Blue economy](https://www.theblueeconomy.org/en/)  
 [植物雑学事典](http://www1.ous.ac.jp/garden/hada/index.html) 
+[GTDB](https://gtdb.ecogenomic.org/)  
 
 ### Earth science database
 風速、海流、波 [[1](https://earth.nullschool.net/jp/), [2](https://earth.nullschool.net/jp/about.html), [github](https://github.com/cambecc/earth)]

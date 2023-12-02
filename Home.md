@@ -28,6 +28,11 @@ MetaboLights [[1](https://www.ebi.ac.uk/metabolights/), [github](https://github.
 [GNPS](https://gnps.ucsd.edu/)  
 [mzCloud](https://www.mzcloud.org/)  
 [CSI:FingerID](https://bio.informatik.uni-jena.de/software/sirius/)
+[Metabolomics.JP](http://metabolomics.jp/wiki/Main_Page)  
+[LipidBank](https://lipidbank.jp/)  
+[Carotenoids Database](http://carotenoiddb.jp/)  
+[Food Metabolome Repository](http://metabolites.in/foods/)
+[Thing Metabolome Repository](http://metabolites.in/things/)  
 
 ### Biodiversity database
 

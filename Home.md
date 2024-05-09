@@ -12,6 +12,7 @@ DDBJ [[1](https://www.ddbj.nig.ac.jp/index.html), [github](https://github.com/dd
 NCBI [[1](https://www.ncbi.nlm.nih.gov/), [github](https://github.com/ncbi)]   
 EBI [[1](https://www.ebi.ac.uk/)]  
 INSDC [[1](https://www.insdc.org/)]  
+[Gene Curation DS](https://fgi.kazusa.or.jp/gcds/#)  
 
 ### Metabolome database  
 
@@ -43,7 +44,12 @@ MetaboLights [[1](https://www.ebi.ac.uk/metabolights/), [github](https://github.
 [OBIS](https://obis.org/)  
 [Blue economy](https://www.theblueeconomy.org/en/)  
 [植物雑学事典](http://www1.ous.ac.jp/garden/hada/index.html)  
+[日本動物園水族館協会（JAZA）](https://www.jaza.jp/)  
 [GTDB](https://gtdb.ecogenomic.org/)  
 
-### Earth science database
+### Other database
 風速、海流、波 [[1](https://earth.nullschool.net/jp/), [2](https://earth.nullschool.net/jp/about.html), [github](https://github.com/cambecc/earth)]
+[Integbio](https://integbio.jp/dbcatalog/)  
+[LSDBアーカイブ](https://dbarchive.biosciencedbc.jp/)  
+[SO](http://www.sequenceontology.org/)  
+[dglab](https://www.dglab.com/)  

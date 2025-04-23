@@ -46,6 +46,8 @@ MetaboLights [[1](https://www.ebi.ac.uk/metabolights/), [github](https://github.
 [植物雑学事典](http://www1.ous.ac.jp/garden/hada/index.html)  
 [日本動物園水族館協会（JAZA）](https://www.jaza.jp/)  
 [GTDB](https://gtdb.ecogenomic.org/)  
+[Kazusa Genome Atlas](https://genome.kazusa.or.jp/home/)  
+[Genome sequence data availability for the Japanese Red List](https://biokirr.com/Japanese-Red-List-Genomes/)  
 
 ### Other database
 風速、海流、波 [[1](https://earth.nullschool.net/jp/), [2](https://earth.nullschool.net/jp/about.html), [github](https://github.com/cambecc/earth)]
